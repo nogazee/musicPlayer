@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="code.js"></script>
+  </head>
+  <body>
+    <div class="player-border" id="player-border">
+      <div class="player" id="player">
+        <img class="player-img" id="player-img" />
+        <p class="title player-element" id="title"></p>
+        <p class="author player-element" id="author"></p>
+        <div class="time-container player-element">
+          <p class="time-text" id="time-start"></p>
+          <p class="time-text" id="time-end"></p>
+        </div>
+        <div class="slider-container player-element">
+          <input
+            class="slider"
+            id="progress-bar"
+            type="range"
+            min="0"
+            max="100"
+            value="0"
+          />
+        </div>
+        <div class="btns player-element">
+          <img
+            class="player-btn"
+            id="prev-btn"
+            src="assets/media/Stop_and_play_fill_reverse.svg"
+          />
+          <img
+            class="player-btn"
+            id="play-btn"
+            src="assets/media/Play_fill.svg"
+          />
+          <img
+            class="player-btn"
+            id="next-btn"
+            src="assets/media/Stop_and_play_fill.svg"
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
